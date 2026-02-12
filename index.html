@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>To-Do List MVC</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <h1>To-Do List</h1>
+
+    <form id="task-form">
+      <input id="task-input" type="text" placeholder="Nouvelle tâche..." required>
+
+      <select id="task-category">
+        <option value="travail">Travail</option>
+        <option value="maison">Maison</option>
+        <option value="divers">Divers</option>
+      </select>
+
+      <button type="submit">Ajouter</button>
+    </form>
+
+    <h3>Filtrer :</h3>
+    <select id="filter-category">
+      <option value="all">Toutes</option>
+      <option value="travail">Travail</option>
+      <option value="maison">Maison</option>
+      <option value="divers">Divers</option>
+    </select>
+
+    <ul id="task-list"></ul>
+  </main>
+
+  <script type="module" src="./controller.js"></script>
+</body>
+
+</html>
